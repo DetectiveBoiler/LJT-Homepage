@@ -7,12 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
+I am **Junteng Liu**, a first-year PhD candidate at HKUST NLP Group. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
 
 ## Personal Details
 
 - **Name:** Junteng Liu
-- **Current Position:** First-year PhD candidate at the HKUST NLP Group
+- **Current Position:** First-year PhD candidate at HKUST NLP Group
 - **Supervisor:** Professor Junxian He (PhD supervisor; previously advised me during my undergraduate studies at SJTU)
 - **Research Focus:** Natural Language Processing and Machine Learning
 
@@ -24,14 +24,14 @@ I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group. I gradu
 
 ## Academic Background
 
-- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024-Present
-- **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020-2024; graduated in June 2024
+- **Ph.D. in Computer Science** at Hong Kong University of Science and Technology (HKUST), 2024-Present
+- **B.Eng.** at Shanghai Jiao Tong University (SJTU), 2020-2024; graduated in June 2024
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025 - Present
-- **Research Intern**, Tencent WXG, June 2024 - September 2024; advised by Zifei Shan
-- **Research Intern**, Shanghai AI Lab, June 2023 - December 2023; advised by Prof. Yu Cheng
+- **Research Intern** at MINIMAX, February 2025 - Present
+- **Research Intern** at Tencent WXG, June 2024 - September 2024; advised by Zifei Shan
+- **Research Intern** at Shanghai AI Lab, June 2023 - December 2023; advised by Prof. Yu Cheng
 
 ## Publications
 
